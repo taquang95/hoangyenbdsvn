@@ -13,34 +13,34 @@ export default function InteractiveCallback() {
     if (proj === 'Vinhomes Smart City') {
       switch (aptType) {
         case 'Studio': return 2600; // 2.6 Tỷ
-        case '1PN': return 3400;    // 3.4 Tỷ
+        case '1PN': return 3500;    // 3.5 Tỷ
         case '2PN': return 4800;    // 4.8 Tỷ
-        case '3PN': return 6500;    // 6.5 Tỷ
+        case '3PN': return 6800;    // 6.8 Tỷ
         default: return 4800;
       }
     } else if (proj === 'Imperia Sky Park') {
       switch (aptType) {
         case 'Studio': return 2800; // 2.8 Tỷ
-        case '1PN': return 3500;    // 3.5 Tỷ
-        case '2PN': return 5000;    // 5.0 Tỷ
-        case '3PN': return 6800;    // 6.8 Tỷ
-        default: return 5000;
+        case '1PN': return 4000;    // 4.0 Tỷ
+        case '2PN': return 5600;    // 5.6 Tỷ
+        case '3PN': return 8200;    // 8.2 Tỷ
+        default: return 5600;
       }
     } else if (proj === 'Masteri Grand Coast') {
       switch (aptType) {
-        case 'Studio': return 2800; // 2.8 Tỷ
-        case '1PN': return 3800;    // 3.8 Tỷ
-        case '2PN': return 5500;    // 5.5 Tỷ
+        case 'Studio': return 2500; // 2.5 Tỷ
+        case '1PN': return 3300;    // 3.3 Tỷ
+        case '2PN': return 5200;    // 5.2 Tỷ
         case '3PN': return 7800;    // 7.8 Tỷ
-        default: return 5500;
+        default: return 5200;
       }
-    } else { // Masterise Hà Nội Sesson Gaden
+    } else { // Lumière Hanoi Seasons Garden
       switch (aptType) {
-        case 'Studio': return 3500; // 3.5 Tỷ
-        case '1PN': return 4800;    // 4.8 Tỷ
-        case '2PN': return 6800;    // 6.8 Tỷ
-        case '3PN': return 9500;    // 9.5 Tỷ
-        default: return 6800;
+        case 'Studio': return 4800; // 4.8 Tỷ
+        case '1PN': return 6800;    // 6.8 Tỷ
+        case '2PN': return 9800;    // 9.8 Tỷ
+        case '3PN': return 14500;   // 14.5 Tỷ
+        default: return 9800;
       }
     }
   };
@@ -200,7 +200,7 @@ Hãy gửi cho tôi bảng phân tích dòng tiền chi tiết và quỹ căn ng
                       Chọn Dự Án Quan Tâm
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                      {['Vinhomes Smart City', 'Imperia Sky Park', 'Masteri Grand Coast', 'Masterise Hà Nội Sesson Gaden'].map((p) => (
+                      {['Vinhomes Smart City', 'Imperia Sky Park', 'Lumière Hanoi Seasons Garden', 'Masteri Grand Coast'].map((p) => (
                         <button
                           key={p}
                           type="button"
@@ -283,7 +283,7 @@ Hãy gửi cho tôi bảng phân tích dòng tiền chi tiết và quỹ căn ng
                     <input
                       type="range"
                       min="1500"
-                      max="12000"
+                      max="18000"
                       step="100"
                       value={budget}
                       onChange={(e) => setBudget(Number(e.target.value))}
@@ -291,8 +291,8 @@ Hãy gửi cho tôi bảng phân tích dòng tiền chi tiết và quỹ căn ng
                     />
                     <div className="flex justify-between text-[10px] text-gray-500 font-mono mt-1">
                       <span>1.5 Tỷ</span>
-                      <span>6.5 Tỷ</span>
-                      <span>12 Tỷ</span>
+                      <span>9.5 Tỷ</span>
+                      <span>18 Tỷ</span>
                     </div>
                   </div>
 

@@ -18,7 +18,7 @@ export default function Hero() {
       >
         <img 
           src="https://i.postimg.cc/Pfc27D5D/anh-bia-hy.jpg"
-          alt="Premium Real Estate City Skyline Cover"
+          alt="Hoàng Yến BĐS - Tư vấn bất động sản cao cấp Hà Nội"
           referrerPolicy="no-referrer"
           fetchPriority="high"
           decoding="async"
@@ -76,7 +76,7 @@ export default function Hero() {
           transition={{ delay: 0.4, duration: 0.4 }}
           className="text-sm font-medium text-gray-300 mt-2.5 max-w-md mx-auto leading-relaxed"
         >
-          Chuyên viên tư vấn BĐS cao cấp tại các dự án <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Vinhomes Smart City</span>, <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Imperia Sky Park</span> & <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Hà Nội Sesson Garden</span>. Đồng hành hỗ trợ giải pháp an cư, phân tích dòng tiền đầu tư tối ưu.
+          Chuyên viên tư vấn BĐS cao cấp tại các dự án <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Vinhomes Smart City</span>, <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Imperia Sky Park</span>, <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Lumière Hanoi Seasons Garden</span> &amp; <span className="text-brand-gold font-semibold underline decoration-brand-red/50">Masteri Grand Coast</span>. Đồng hành hỗ trợ giải pháp an cư, phân tích dòng tiền đầu tư tối ưu.
         </motion.p>
       </div>
 

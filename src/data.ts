@@ -41,10 +41,14 @@ export const projectsData: Project[] = [
     id: 'p1',
     name: 'Vinhomes Smart City',
     status: 'active',
-    description: 'Đại đô thị thông minh đẳng cấp quốc tế tại phía Tây Hà Nội. Hội tụ các phân phân khu căn hộ cao cấp nhất như Masteri West Heights, Lumiere Evergreen, The Tonkin với không gian sống thời thượng.',
-    location: 'Đại lộ Thăng Long, Tây Mỗ & Đại Mỗ, Nam Từ Liêm, Hà Nội',
+    description: 'Đại đô thị thông minh quy mô 280 ha tại phía Tây Hà Nội, vận hành theo mô hình "All-in-one" hiện đại. Hội tụ các phân khu căn hộ cao cấp tiêu biểu như Masteri West Heights, Lumière Evergreen, The Tonkin với không gian sống năng động và cộng đồng cư dân văn minh.',
+    location: 'Đại lộ Thăng Long, Tây Mỗ – Đại Mỗ, Nam Từ Liêm, Hà Nội',
     developer: 'Vinhomes / Masterise Homes',
-    highlights: ['3 đại công viên liên hoàn (Central Park, Sportia Park, Zen Park)', 'Kết nối trực tiếp 3 tuyến metro 5, 6, 7 trọng điểm', 'Vận hành thông minh chuẩn quốc tế & bàn giao cao cấp'],
+    highlights: [
+      'Bộ 3 công viên liên hoàn 16,3 ha: Central Park (hồ điều hòa 4,8 ha), Sportia Park & Vườn Nhật Zen Park 6 ha',
+      'Hệ sinh thái "All-in-one": Vincom Mega Mall, Bệnh viện Vinmec, hệ thống trường Vinschool & xe buýt điện VinBus',
+      'Kết nối trực tiếp Đại lộ Thăng Long – Vành đai 3.5, đón đầu 3 tuyến Metro trọng điểm số 5, 6, 7'
+    ],
     image: 'https://i.postimg.cc/PJ0jZFWF/vinhomes-smart-city.jpg',
     ctaText: 'Nhận bảng giá và quỹ căn mới nhất',
     priceEstimate: 'Khoảng 65 - 110 triệu/m²'
@@ -53,41 +57,49 @@ export const projectsData: Project[] = [
     id: 'p2',
     name: 'Imperia Sky Park',
     status: 'new',
-    description: 'Tổ hợp căn hộ cao cấp sở hữu tọa độ vàng trên trục đường Minh Khai. Kiến tạo không gian sống sinh thái trong lòng phố thị với vườn chân mây và bể bơi vô cực ngắm trọn sông Hồng thơ mộng.',
-    location: '423 Minh Khai, Hai Bà Trưng, Hà Nội',
+    description: 'Tổ hợp căn hộ cao cấp chuẩn "Sky Living" do MIK Group phát triển trên quỹ đất ~4 ha ngay mặt tiền Đại lộ Thăng Long, gồm 6 tòa tháp cao 31–40 tầng. Kiến tạo không gian sống trên cao chuẩn resort giữa tâm điểm kết nối phía Tây Thủ đô.',
+    location: 'Ô đất HH3, KĐT Nam An Khánh, Đại lộ Thăng Long, Hoài Đức, Hà Nội',
     developer: 'MIK Group',
-    highlights: ['Vị trí vàng trung tâm Hai Bà Trưng kết nối nhanh lên Phố Cổ', 'Bể bơi vô cực & Vườn chân mây tầng mái độc bản', 'Hệ thống 89 tiện ích khép kín đồng bộ chuẩn quốc tế'],
+    highlights: [
+      'Tọa độ cửa ngõ phía Tây: mặt tiền Đại lộ Thăng Long, sát nút giao Vành đai 3.5 & tuyến Metro số 5 (Văn Cao – Hòa Lạc)',
+      'Quy mô 6 tòa tháp (31–40 tầng) tích hợp nhà để xe nổi 7 tầng & hệ thống cầu nối liên tòa hiện đại',
+      'Hệ sinh thái 68 tiện ích chuẩn resort: Sky Garden, Sky Pool, Sport Garden (tennis, pickleball, bóng rổ) & Business Lounge'
+    ],
     image: 'https://i.postimg.cc/Rh2Bfb78/imperia-sky-park-kich-hoat-tam-diem-ket-noi-tay-thu-do.jpg',
-    ctaText: 'Nhận tư vấn quỹ căn chuyển nhượng tốt',
-    priceEstimate: 'Khoảng 70 - 90 triệu/m²'
+    ctaText: 'Nhận bảng giá & quỹ căn đợt mới nhất',
+    priceEstimate: 'Khoảng 85 - 95+ triệu/m²'
   },
   {
     id: 'p3',
-    name: 'Masterise Hà Nội Sesson Gaden',
+    name: 'Lumière Hanoi Seasons Garden',
     status: 'active',
-    description: 'Siêu dự án phức hợp thương mại và căn hộ hạng sang được mong chờ nhất tại quận Thanh Xuân. Tọa lạc trên mảnh đất vàng Nguyễn Trãi, hứa hẹn biểu tượng sống xa hoa bậc nhất thủ đô.',
-    location: '233 - 235 Nguyễn Trãi, Thanh Xuân, Hà Nội',
+    description: 'Tổ hợp căn hộ hạng sang quy mô ~8,3 ha gồm 10 tòa tháp cao 35–46 tầng trên quỹ đất vàng nội đô hiếm hoi mặt tiền Nguyễn Trãi (khu Cao Xà Lá cũ). Mật độ xây dựng thấp chỉ ~28,8%, phát triển theo chuẩn quốc tế bộ sưu tập Lumière Series & Masteri Collection.',
+    location: 'Số 233, 233B & 235 Nguyễn Trãi, Thanh Xuân, Hà Nội',
     developer: 'Masterise Homes',
-    highlights: ['Siêu dự án phức hợp thương mại đắc địa nhất quận Thanh Xuân', 'Tâm điểm kết nối trực tiếp nhà ga đường sắt trên cao Metro Cát Linh', 'Hệ sinh thái dịch vụ Vingroup khép kín đẳng cấp quốc tế'],
+    highlights: [
+      'Quỹ đất vàng 8,3 ha mặt tiền Nguyễn Trãi, đối diện Royal City & liền kề ga Thượng Đình (Metro Cát Linh – Hà Đông)',
+      'Quy mô 10 tòa tháp cao 35–46 tầng, mật độ xây dựng chỉ ~28,8% cùng hệ cảnh quan vườn 4 mùa nội đô hiếm có',
+      'Đa dạng sản phẩm hạng sang từ Studio, 1PN–4PN đến Duplex, Penthouse tiêu chuẩn bàn giao quốc tế Masterise Homes'
+    ],
     image: 'https://i.postimg.cc/90shTNdv/lumiere-hanoi-seasons-garden-1.jpg',
     ctaText: 'Đăng ký nhận thông tin sớm nhất',
-    priceEstimate: 'Khoảng 110 - 150 triệu/m²'
+    priceEstimate: 'Khoảng 120 - 170+ triệu/m²'
   },
   {
     id: 'p4',
     name: 'Masteri Grand Coast',
     status: 'new',
-    description: 'Siêu phẩm căn hộ hạng sang tiếp theo của Masterise Homes tại trái tim Ocean City (Vinhomes Ocean Park 3). Sở hữu thiết kế kính viền cong Low-E duy mỹ đẳng cấp và tầm nhìn trực diện tuyệt đỉnh ôm trọn vịnh biển bốn mùa Paradise Bay.',
-    location: 'Vinhomes Ocean Park 3, Nghĩa Trụ, Văn Giang, Hưng Yên',
+    description: 'Khu căn hộ compound phong cách nghỉ dưỡng (Resort Living) do Masterise Homes phát triển tại đại đô thị Vinhomes Ocean Park 2. Quy mô ~7,2 ha gồm 7 tòa tháp cao 27 tầng (phân khu The Wave & The Sand) với tầm nhìn trực diện công viên biển tạo sóng VinWonders Wave Park.',
+    location: 'Vinhomes Ocean Park 2 (Ocean City), Văn Giang, Hưng Yên',
     developer: 'Masterise Homes',
     highlights: [
-      'Vị trí độc tôn kế cận Vịnh biển bốn mùa Paradise Bay & Mega Grand World',
-      'Đặc quyền đặc lợi với cụm tiện ích trong nhà đẳng cấp: Hồ bơi panorama tầng mái, phòng gym chuẩn quốc tế, rạp chiếu phim sang trọng',
-      'Tiêu chuẩn bàn giao chuẩn khách sạn 5 sao quốc tế từ các thương hiệu hàng đầu thế giới'
+      'Vị trí "Front Row" trực diện công viên biển tạo sóng VinWonders Wave Park, kết nối nhanh Cao tốc Hà Nội – Hải Phòng & Vành đai 3.5',
+      'Mật độ xây dựng chỉ 15,8%, sở hữu 4 công viên nội khu 5,3 ha cùng hơn 180 tiện ích đặc quyền chuẩn resort 5 sao',
+      '02 tầng hầm liên thông toàn khu rộng rãi, giải quyết triệt để nhu cầu đỗ xe ô tô cho cư dân'
     ],
     image: 'https://i.postimg.cc/j5S88J22/V03-CT05-OVERVIEW-02.jpg',
-    ctaText: 'Đăng ký nhận bảng giá & quỹ căn ngoại giao đợt 1',
-    priceEstimate: 'Khoảng 75 - 95 triệu/m²'
+    ctaText: 'Đăng ký nhận bảng giá & quỹ căn ngoại giao',
+    priceEstimate: 'Khoảng 65 - 90 triệu/m²'
   }
 ];
 

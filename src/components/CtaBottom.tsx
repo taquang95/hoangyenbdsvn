@@ -20,7 +20,7 @@ export default function CtaBottom() {
         <div className="absolute top-0 right-0 w-24 h-24 bg-brand-gold/10 rounded-full blur-xl pointer-events-none" />
         
         <h3 className="text-xl sm:text-2xl font-sans font-black text-white tracking-tight leading-snug">
-          Anh/chị đang quan tâm dự án Vinhomes & Imperia?
+          Anh/chị đang quan tâm dự án Vinhomes, Imperia &amp; Masterise?
         </h3>
         
         <p className="text-sm text-brand-gold font-bold mt-2 font-sans">
@@ -75,7 +75,7 @@ export default function CtaBottom() {
         </div>
 
         <p className="text-[10px] text-gray-600 font-mono tracking-wider">
-          © {new Date().getFullYear()} HOÀNG YẾN BDS • UY TÍN TẠO NIỀM TIN
+          © {new Date().getFullYear()} HOÀNG YẾN BĐS • UY TÍN TẠO NIỀM TIN
         </p>
       </footer>
     </section>

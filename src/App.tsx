@@ -11,8 +11,24 @@ import StickyBottomBar from './components/StickyBottomBar';
 
 export default function App() {
   useEffect(() => {
-    // Add title change or meta adjustments if needed
-    document.title = 'Quang Masterise Homes - Tư Vấn Bất Động Sản Cao Cấp Masterise Homes Ocean City';
+    document.title = 'Hoàng Yến BĐS – Tư Vấn Bất Động Sản Cao Cấp Hà Nội';
+
+    const currentUrl = window.location.origin + window.location.pathname;
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = currentUrl;
+
+    let ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+    if (!ogUrl) {
+      ogUrl = document.createElement('meta');
+      ogUrl.setAttribute('property', 'og:url');
+      document.head.appendChild(ogUrl);
+    }
+    ogUrl.content = currentUrl;
   }, []);
 
   return (
